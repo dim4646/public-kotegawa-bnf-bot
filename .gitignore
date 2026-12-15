@@ -1,0 +1,13 @@
+# secrets
+ops.env
+*.env
+!ops.env.example
+
+# runtime data
+kotegawa_state.json
+menu_offset.json
+logs/
+web/
+*.log
+*.bak*
+__pycache__/
